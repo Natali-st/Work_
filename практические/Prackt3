@@ -1,0 +1,11 @@
+def pen(l, d, s):
+    if d == 'h':
+        print(l * s)
+    if d == 'v':
+        i = 0
+        while i < l:
+            print(s)
+            i = i + 1
+
+pen(20, 'h', '*')
+pen(10, 'v', '*')
