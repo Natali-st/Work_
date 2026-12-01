@@ -1,0 +1,12 @@
+def ema(num):
+    if num < 2:
+        return False
+    u = 2
+    while u < num:
+        if num % u == 0:
+            return False
+        u = u + 1
+    return True
+
+print(ema(40))
+print(ema(100))
