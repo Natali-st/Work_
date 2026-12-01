@@ -1,0 +1,8 @@
+prices = {
+    "хлеб": 50,
+    "молоко": 90,
+    "сыр": 150
+}
+
+for hal, price in prices.items():
+    print(hal, "-", price, "руб.")
