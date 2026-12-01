@@ -1,0 +1,11 @@
+def fonk(start, end):
+    if start > end:
+        start, end = end, start
+    rut = 0
+    a = start
+    while a <= end:
+        rut = rut + a
+        a = a + 1
+    return rut
+
+print(fonk(1, 100))
