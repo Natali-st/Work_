@@ -1,1 +1,9 @@
+student = {
+"name": "Анна",
+"age": 18,
+"group": "ИС-11"
+}
 
+print("имя: ", student["name"])
+print("лет:", student["age"])
+print("группа: ", student["group"])
