@@ -1,0 +1,16 @@
+def luk(num):
+    if num < 100000 or num > 999999:
+        return False
+    s1 = num // 100000 % 10
+    s2 = num // 10000 % 10
+    s3 = num // 1000 % 10
+    s4 = num // 100 % 10
+    s5 = num // 10 % 10
+    s6 = num % 10
+    if s1 + s2 + s3 == s4 + s5 + s6:
+        return True
+    else: 
+        return False
+
+print(luk(123420))
+print(luk(723422))
