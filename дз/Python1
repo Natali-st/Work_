@@ -1,7 +1,7 @@
 student = {
-"name": "Анна",
-"age": 18,
-"group": "ИС-11"
+    "name": "Анна",
+    "age": 18,
+    "group": "ИС-11"
 }
 
 print("имя: ", student["name"])
