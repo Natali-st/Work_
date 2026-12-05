@@ -1,0 +1,29 @@
+x = int(input("введите х: "))
+y = int(input("Введите степень y: "))
+print(x, "в степени", y, "=", x ** y)
+
+
+num = list(range(100, 1000))
+su = [n for n in numbers
+      if len(set(str(n))) <= 2]
+print(len(su))
+
+num = [str(i) for i in range(10)]
+for n in range(100, 10000):
+    p = [d for d in str(n)]
+    if len(set(p)) == len(p):
+        count += 1
+print(count)
+
+
+c = int(input("Введите "))
+sign = "-" if c < 0 else ""
+Dim = [d for d in str(abs(c))]
+Fil = [d for d in Dim if d not in "36"]
+
+if Fil:
+    print(sign + "".join(Fil))
+else:
+    print(0)
+
+
