@@ -1,0 +1,56 @@
+#1
+def o():
+    print('''Don't compare yourself with anyone in this world…
+if you do so, you are insulting yourself.
+                    Bill Gates''')
+
+#2
+def num(a, b):
+    if a > b:
+       a, b = b, a
+    for n in range(a + 1, b):
+        if n % 2 == 0:
+            print(n)
+
+#3
+def so(sid, sym, fil):
+    for i in range(sid):
+        if fil:
+            print(sym * sid)
+        else:
+             if i == 0 or i == sid - 1:
+                 print(sym * sid)
+             else:
+                 print(sym + " " * (sid - 2) + sym)
+
+#4
+def ui(a, b, c, d, e):
+    small = a
+    for x in (b, c, d, e):
+        if x < small:
+            small = x
+    return small
+
+#5
+def f(start, end):
+    if start > end:
+        start, end = end, start
+    result = 1
+    for n in range(start, end + 1):
+         result *= n
+    return result
+
+#6
+def svy(num):
+    num = abs(num)
+    count = 1
+    while num >= 10:
+        num //= 10
+        count += 1
+    return count
+
+#7
+def azi(num):
+    s = str(abs(num))
+    half = len(s) // 2
+    return s[:half] == s[::-1][:half]
